@@ -36,5 +36,7 @@ cargo check
 laravel migrate
 ```
 
-This migration milestone covers the database schema and data restore. Porting the Sigaji PHP
-application's routes, authentication, payroll rules, attendance, and frontend is still pending.
+The first application slice now includes login, unit-scoped dashboard totals, and Rust payroll and
+attendance calculation modules. The remaining Sigaji PHP routes, payroll workflows, attendance
+management, user and unit management, subscription flow, uploads, reports, and frontend are still
+being ported.

@@ -1,4 +1,18 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Sigaji on Laravel Rust
+
+This repository contains the Rust migration workspace for Sigaji. It currently includes the
+MariaDB/MySQL schema, the VPS data restore, login, a unit-scoped dashboard, and the first payroll
+and attendance calculation modules.
+
+Database setup and the restored row counts are documented in
+[docs/database-migration.md](docs/database-migration.md). The uploaded SQL dump and local database
+credentials are kept outside Git.
+
+```sh
+cargo run
+```
+
+The remaining Sigaji screens and workflows are still being ported from the PHP application.
 
 ## About Laravel
 
