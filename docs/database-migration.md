@@ -36,7 +36,7 @@ cargo check
 laravel migrate
 ```
 
-The first application slice now includes login, unit-scoped dashboard totals, and Rust payroll and
-attendance calculation modules. The remaining Sigaji PHP routes, payroll workflows, attendance
-management, user and unit management, subscription flow, uploads, reports, and frontend are still
-being ported.
+The first application slice now includes login, unit-scoped dashboard totals, read-only lists for
+employees, attendance, and payroll, and Rust payroll and attendance calculation modules. The
+remaining Sigaji workflows for creating and editing records, payroll generation, imports, settings,
+subscriptions, uploads, reports, and the rest of the frontend are still being ported.

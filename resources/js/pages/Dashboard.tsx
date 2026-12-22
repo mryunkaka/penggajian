@@ -1,4 +1,4 @@
-import { Head, router } from '@inertiajs/react';
+import { Head, Link, router } from '@inertiajs/react';
 
 interface Props {
     name: string;
@@ -38,7 +38,12 @@ export default function Dashboard({ name, employees, attendance, payroll }: Prop
                             </article>
                         ))}
                     </section>
-                    <p className="mt-8 text-sm text-slate-500">Ringkasan ini mencakup seluruh data pada unit Anda. Modul payroll, absensi, dan pengelolaan pengguna sedang dalam migrasi.</p>
+                    <nav className="mt-8 flex flex-wrap gap-3">
+                        <Link href="/users" className="rounded-xl bg-white px-4 py-3 font-semibold text-slate-800 shadow-sm hover:bg-slate-50">Karyawan</Link>
+                        <Link href="/attendance" className="rounded-xl bg-white px-4 py-3 font-semibold text-slate-800 shadow-sm hover:bg-slate-50">Absensi</Link>
+                        <Link href="/payroll" className="rounded-xl bg-white px-4 py-3 font-semibold text-slate-800 shadow-sm hover:bg-slate-50">Penggajian</Link>
+                    </nav>
+                    <p className="mt-8 text-sm text-slate-500">Daftar dan alur pengelolaan data masih dalam migrasi.</p>
                 </div>
             </main>
         </>
