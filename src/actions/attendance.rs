@@ -13,6 +13,18 @@ pub fn calculate_late_from_record(
     calculate_late_minutes(arrival, shift, role, tolerance_minutes, scheduled_start)
 }
 
+pub fn is_valid_time(value: &str) -> bool {
+    let Some((hour, minute)) = value.split_once(':') else {
+        return false;
+    };
+    hour.len() == 2
+        && minute.len() == 2
+        && hour.bytes().all(|byte| byte.is_ascii_digit())
+        && minute.bytes().all(|byte| byte.is_ascii_digit())
+        && hour.parse::<u8>().is_ok_and(|hour| hour < 24)
+        && minute.parse::<u8>().is_ok_and(|minute| minute < 60)
+}
+
 pub fn calculate_late_minutes(
     arrival: Option<&str>,
     shift: Option<i32>,

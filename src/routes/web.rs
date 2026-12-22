@@ -13,6 +13,8 @@ pub fn routes(route: &mut Router) {
         route.get("/", dashboard::show);
         route.get("/users", users::index);
         route.get("/attendance", attendance::index);
+        route.get("/attendance/create", attendance::create);
+        route.post("/attendance", attendance::store);
         route.get("/payroll", payroll::index);
         route.post("/payroll/generate", payroll::generate);
         route.post("/logout", auth::destroy);
