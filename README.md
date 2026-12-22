@@ -2,7 +2,7 @@
 
 This repository contains the Rust migration workspace for Sigaji. It currently includes the
 MariaDB/MySQL schema, the VPS data restore, login, a unit-scoped dashboard, read-only employee,
-attendance, and payroll lists, and the first payroll and attendance calculation modules.
+attendance, and payroll lists, payroll generation, and payroll and attendance calculation modules.
 
 Database setup and the restored row counts are documented in
 [docs/database-migration.md](docs/database-migration.md). The uploaded SQL dump and local database

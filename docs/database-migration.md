@@ -37,6 +37,6 @@ laravel migrate
 ```
 
 The first application slice now includes login, unit-scoped dashboard totals, read-only lists for
-employees, attendance, and payroll, and Rust payroll and attendance calculation modules. The
-remaining Sigaji workflows for creating and editing records, payroll generation, imports, settings,
-subscriptions, uploads, reports, and the rest of the frontend are still being ported.
+employees, attendance, and payroll, payroll generation, and Rust payroll and attendance calculation
+modules. The remaining Sigaji workflows for creating and editing records, attendance imports,
+settings, subscriptions, uploads, reports, and the rest of the frontend are still being ported.

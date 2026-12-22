@@ -14,6 +14,7 @@ pub fn routes(route: &mut Router) {
         route.get("/users", users::index);
         route.get("/attendance", attendance::index);
         route.get("/payroll", payroll::index);
+        route.post("/payroll/generate", payroll::generate);
         route.post("/logout", auth::destroy);
     });
 
